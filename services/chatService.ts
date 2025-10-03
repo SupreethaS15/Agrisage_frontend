@@ -19,13 +19,16 @@ interface ChatApiResponse {
 export const getChatResponse = async (
   requestBody: ChatRequestBody
 ): Promise<ChatApiResponse> => {
-  const response = await fetch("http://127.0.0.1:8000/api/chat", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(requestBody),
-  });
+  const response = await fetch(
+    "https://agrisage-backend-zldj.onrender.com/api/chat",
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(requestBody),
+    }
+  );
 
   if (!response.ok) {
     const errorData = await response.json().catch(() => ({}));

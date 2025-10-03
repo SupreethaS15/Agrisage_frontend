@@ -15,6 +15,8 @@ import PredictionForm from "./components/PredictionForm.tsx";
 import YieldReport from "./components/YieldReport.tsx";
 import CustomChatbot from "./components/CustomChatbot.tsx";
 
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
+
 const parseFarmData = (csv: string): FarmData[] => {
   const lines = csv.trim().split("\n");
   const headers = lines[0].split(",").map((h) => h.trim());
@@ -67,7 +69,7 @@ const App: React.FC = () => {
     setActiveTab("report");
 
     // Fetch Recommendation (fast)
-    fetch("http://127.0.0.1:8000/api/recommendation", {
+    fetch(`${API_BASE_URL}/api/recommendation`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -99,7 +101,7 @@ const App: React.FC = () => {
       });
 
     // Fetch Time Series (slow, runs in background)
-    fetch("http://127.0.0.1:8000/api/timeseries", {
+    fetch(`${API_BASE_URL}/api/recommendation`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({

@@ -2,8 +2,7 @@
 import { PredictionRequest, PredictionResult, FarmerProfile } from "../types";
 
 // Configuration - Update this with your actual backend URL
-const BACKEND_BASE_URL =
-  process.env.REACT_APP_BACKEND_URL || "http://127.0.0.1:8000";
+const BACKEND_BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
 interface BackendPredictionRequest {
   crop: string; // renamed to match backend expected field
