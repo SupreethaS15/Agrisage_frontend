@@ -1,0 +1,49 @@
+/* file: src/components/TabSelector.css */
+.tab-selector-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.tab-option {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  min-width: 300px;
+}
+
+.tab-option:hover {
+  border-color: #a7f3d0;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.tab-option.active {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+}
+
+.tab-icon-wrapper {
+  margin-right: 1rem;
+}
+
+.tab-icon {
+  width: 24px;
+  height: 24px;
+  color: #16a34a;
+}
+
+.tab-text-content .tab-title {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.tab-text-content .tab-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+}

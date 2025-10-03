@@ -1,0 +1,404 @@
+/* Container */
+.prediction-form-container {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.prediction-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.prediction-form-header h3 {
+  font-size: 1.125rem; /* text-lg */
+  font-weight: 600;
+  color: #1f2937; /* gray-800 */
+}
+
+.backend-status-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.backend-status-connecting {
+  background-color: #f59e0b; /* yellow-500 */
+}
+
+.backend-status-connected {
+  background-color: #22c55e; /* green-500 */
+}
+
+.backend-status-offline {
+  background-color: #ef4444; /* red-500 */
+}
+
+.backend-status-text {
+  font-size: 0.875rem;
+  color: #4b5563; /* gray-600 */
+}
+
+/* Warning box */
+.warning-box {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background-color: #fef3c7; /* yellow-50 */
+  border: 1px solid #fde68a; /* yellow-200 */
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #b45309; /* yellow-800 */
+}
+
+/* Form */
+.prediction-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.grid-2cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.md-col-span-2 {
+  grid-column: span 2;
+}
+
+/* Input, select */
+.prediction-form input,
+.prediction-form select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 0.375rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.prediction-form input:focus,
+.prediction-form select:focus {
+  border-color: #22c55e; /* brand-green-500 */
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.3); /* focus:ring */
+}
+
+/* Buttons */
+.button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button-primary {
+  background-color: #16a34a; /* brand-green-600 */
+  color: white;
+  font-weight: 600;
+}
+
+.button-primary:hover {
+  background-color: #15803d; /* brand-green-700 */
+}
+
+.button-primary:disabled {
+  background-color: #86efac; /* brand-green-300 */
+  cursor: not-allowed;
+}
+
+.button-secondary {
+  background-color: #f3f4f6; /* gray-100 */
+  color: #374151; /* gray-700 */
+}
+
+.button-secondary:hover {
+  background-color: #e5e7eb; /* gray-200 */
+}
+
+.button-blue {
+  background-color: #bfdbfe; /* blue-100 */
+  color: #1d4ed8; /* blue-700 */
+}
+
+.button-blue:hover {
+  background-color: #93c5fd; /* blue-200 */
+}
+
+/* Weather Box */
+.weather-box {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  background-color: #eff6ff; /* blue-50 */
+  border: 1px solid #bfdbfe; /* blue-200 */
+  border-radius: 0.5rem;
+}
+
+.weather-box h5 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e40af; /* blue-800 */
+  margin-bottom: 0.5rem;
+}
+
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  font-size: 0.75rem;
+}
+
+.weather-grid div span:first-child {
+  color: #2563eb; /* blue-600 */
+  font-weight: 500;
+}
+
+/* Map container */
+.map-container {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #f9fafb; /* gray-50 */
+  border-radius: 0.5rem;
+}
+
+.map-container-inner {
+  width: 100%;
+  height: 20rem;
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 0.5rem;
+  position: relative;
+}
+
+.map-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background-color: #f3f4f6; /* gray-100 */
+  border-radius: 0.5rem;
+}
+
+.map-loading div {
+  text-align: center;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Footer */
+.map-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.625rem; /* text-xs */
+  color: #6b7280; /* gray-500 */
+  margin-top: 0.5rem;
+}
+
+/* ... existing styles */
+
+.error-box {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #f87171;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border-radius: 8px;
+}
+
+.prediction-result-box {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #4ade80;
+  background-color: #f0fdf4;
+  border-radius: 8px;
+}
+
+.prediction-result-box h4 {
+  margin-top: 0;
+  color: #166534;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.result-grid > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-grid strong {
+  font-weight: 600;
+  color: #15803d;
+  margin-bottom: 0.25rem;
+}
+
+.result-grid span {
+  font-size: 1.1rem;
+  color: #1f2937;
+}
+
+.result-warnings {
+  grid-column: 1 / -1; /* Span full width */
+  margin-top: 0.5rem;
+}
+
+.result-warnings ul {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0 0 0;
+}
+
+/* ADD THIS CSS to PredictionForm.css */
+
+/* General cleanup for the new UI */
+.prediction-form-container.clean-ui {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.prediction-form.clean-ui .form-section-title,
+.location-section .form-section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.prediction-form.clean-ui .grid-2cols {
+  gap: 1.5rem;
+}
+
+.prediction-form.clean-ui label {
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.prediction-form.clean-ui input,
+.prediction-form.clean-ui select {
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 0.75rem;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.location-section {
+  margin-top: 2rem;
+}
+
+/* New button group styles */
+.location-mode-selector {
+  display: flex;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.location-mode-button {
+  padding: 0.6rem 1.25rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+.location-mode-button:hover {
+  background-color: #f9fafb;
+}
+
+.location-mode-button.primary {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: white;
+}
+
+.location-mode-button.primary:hover {
+  background-color: #2563eb;
+}
+
+.location-mode-button.secondary {
+  /* This is now the 'active' state for white buttons */
+  border-color: #3b82f6;
+  color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.manual-inputs-container {
+  margin-top: 1rem;
+}
+
+.mt-4 {
+  margin-top: 1.5rem;
+}
+
+.search-wrapper {
+  display: flex;
+  gap: 0.5rem;
+}
+.search-wrapper input {
+  flex-grow: 1;
+}
+.search-wrapper button {
+  padding: 0 1.25rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  cursor: pointer;
+}
+
+.map-container.active {
+  margin-top: 1rem;
+  padding: 0;
+}
+
+.button-submit-yield {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 1rem;
+}
+
+.button-submit-yield:disabled {
+  background-color: #a7f3d0;
+  cursor: not-allowed;
+}
+
+.button-submit-yield:hover:not(:disabled) {
+  background-color: #15803d;
+}

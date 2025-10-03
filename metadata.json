@@ -1,0 +1,6 @@
+{
+  "name": "Copy of AgriSage",
+  "description": "An AI-powered chatbot for farmers. AgriSage provides insights, summaries, and remedies based on farm yield data, and creates on-demand visualizations to help farmers understand their crop performance and make informed decisions.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
